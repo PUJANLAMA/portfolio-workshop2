@@ -1,0 +1,124 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* BACKGROUND VIDEO FIXED */
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       /* Ensures full-screen */
+    z-index: -1;             /* Push video behind everything */
+    opacity: 0.35;           /* Optional dim */
+}
+
+/* BODY */
+body {
+    color: #e6e6e6;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: rgba(20, 20, 34, 0.7);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #4d79ff;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #4d79ff;
+}
+
+/* NAVIGATION */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background: rgba(31, 31, 51, 0.7);
+    padding: 15px 0;
+    gap: 25px;
+    border-bottom: 2px solid #4d79ff;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 18px;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: #4d79ff;
+    border-radius: 8px;
+}
+
+/* MAIN CONTENT */
+main {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 60px;
+    background: rgba(38, 38, 61, 0.8);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* IMAGE */
+.image-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.image-box img {
+    width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    background: #1b1b2d;
+    border: 2px solid #3d3d57;
+    padding: 12px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* BUTTON */
+button {
+    background: #4d79ff;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #355bcc;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(20,20,34,0.75);
+    border-top: 2px solid #4d79ff;
+}
